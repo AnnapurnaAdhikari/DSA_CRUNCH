@@ -7,6 +7,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/AnnapurnaAdhikari/DSA_CRUNCH/tree/master/0007-reverse-integer) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnnapurnaAdhikari/DSA_CRUNCH/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/AnnapurnaAdhikari/DSA_CRUNCH/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/AnnapurnaAdhikari/DSA_CRUNCH/tree/master/0523-continuous-subarray-sum) |
